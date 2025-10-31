@@ -21,3 +21,27 @@ function countMatches(items, ruleKey, ruleValue) {
 }
 
 module.exports = countMatches;
+
+const countMatches = (items, ruleKey, ruleValue) => {
+//     let num = 0
+//     items.filter((item) => {
+//         if( ruleKey === 'type' && item === ruleValue[0]) {
+//              num++
+//         } else if(ruleKey === 'color' &&item === ruleValue[1]) {
+//              num++
+//         } else if (ruleKey === 'name' &&item === ruleValue[2]){
+                return num++    
+//     })
+// };
+let num = 0
+for(let i = 0; i < items.length; i++) {
+    if(ruleKey === 'type' && ruleValue === items[i] [0]) {
+         num += 1
+    } else if (ruleKey === 'color' && ruleValue === items[i] [1]) {
+         num += 1
+    } else if (ruleKey === 'name' && ruleValue === items[i] [2]) {
+         num += 1
+    }
+}
+    return num
+}
